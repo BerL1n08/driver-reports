@@ -1,3 +1,4 @@
-from django.contrib import admin
+from django.contrib import admin   # admin panel asboblari
+from .models import Vehicle        # . = "shu app'ning ichidan", ya'ni reports/models.py dan Vehicle'ni ol
 
-# Register your models here.
+admin.site.register(Vehicle)       # admin'ga: "Vehicle jadvalini ham ko'rsat"
